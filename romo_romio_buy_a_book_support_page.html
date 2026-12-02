@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>Buy a Book • Support a Dream | Romo Romio</title>
+<style>
+:root{--gold:#e4bd66;--gold2:#b88b35;--bg:#090909;--panel:#151515;--muted:#c9c3b7}
+*{box-sizing:border-box}
+body{margin:0;padding:22px 12px;background:radial-gradient(circle at top,#29200e 0,#090909 440px);color:#f6f2e9;font:16px/1.75 Arial,sans-serif}
+.wrap{max-width:780px;margin:auto;background:var(--panel);border:1px solid #705526;border-radius:20px;overflow:hidden;box-shadow:0 18px 55px #0009}
+.hero{text-align:center;padding:42px 20px;background:linear-gradient(135deg,#17130b,#30230e 60%,#111)}
+.kicker{letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-size:12px;font-weight:bold}
+h1{font-size:clamp(30px,6vw,45px);line-height:1.15;margin:12px 0;color:var(--gold)}
+.hero p{margin:7px 0;color:#eee}
+main{padding:clamp(18px,5vw,36px)}
+h2{font-size:21px;color:var(--gold);margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid #594522}
+p{color:#e6e0d5}
+.book{margin:20px 0;padding:24px 18px;text-align:center;background:linear-gradient(145deg,#242016,#121212);border:1px solid var(--gold2);border-radius:16px}
+.price{font-size:34px;font-weight:800;color:var(--gold);margin:4px 0}
+.cta{display:inline-block;margin:12px auto 4px;padding:13px 22px;background:var(--gold);color:#17120a;text-decoration:none;font-weight:800;border-radius:9px}
+.small{font-size:13px;color:var(--muted)}
+.card{background:#1d1d1d;border:1px solid #4e3d20;border-radius:13px;padding:16px;margin:12px 0}
+.row{padding:9px 0;border-bottom:1px solid #34312b;overflow-wrap:anywhere}
+.row:last-child{border:0}
+.key{display:block;color:var(--gold);font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:bold}
+.copy{margin:7px 0 0 7px;padding:6px 11px;border:0;border-radius:6px;background:var(--gold);color:#17120a;font-weight:bold;cursor:pointer}
+.notice{background:#211b0e;border-left:3px solid var(--gold);padding:12px 14px;border-radius:7px;color:#eee}
+footer{text-align:center;padding:20px;color:#bdb5a5;font-size:13px;background:#100e09}
+@media(max-width:480px){body{padding:10px 7px}.hero{padding:30px 14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="kicker">Music • Education • Dreams</div>
+  <h1>ROMO ROMIO</h1>
+  <p>ROMO ROMIO GUITAR ACADEMY</p>
+  <p>❤️ BUY A BOOK — SUPPORT A DREAM ❤️</p>
+</header>
+<main>
+  <section class="book">
+    <div class="kicker">A small purchase • A meaningful contribution</div>
+    <h2 style="border:0;margin:8px 0">THE GUITAR STARTER GUIDE</h2>
+    <p>A beginner-friendly guide to start learning guitar.</p>
+    <div class="price">৳100 BDT</div>
+    <p><b>Buy the book and support music &amp; education.</b></p>
+    <a class="cta" href="#payment">BUY BOOK &amp; DONATE ৳100</a>
+    <p class="small">After payment, keep your transaction ID and follow the verification instructions below.</p>
+  </section>
+
+  <h2>আপনি চাইলে বইটি কিনে সহযোগিতা করতে পারেন ❤️</h2>
+  <p>আমি একজন সংগীতশিল্পী। এই দেশে কেবল সংগীতের ওপর নির্ভর করে জীবিকা নির্বাহ করা বেশ কঠিন। তাই আপনার পক্ষ থেকে বইটি কিনে করা এই সহযোগিতা আমার জন্য অনেক বড় সাহায্য হবে। আপনার এই সহযোগিতা আমাকে আরও এগিয়ে যেতে অনুপ্রেরণা জোগাবে, ইনশাআল্লাহ।</p>
+  <p>রোমো রোমিও গিটার একাডেমি মানুষের স্বপ্ন পূরণের লক্ষ্যে বিভিন্নভাবে কাজ করে যাচ্ছে। এই উদ্যোগগুলো এগিয়ে নিতে আপনার সামর্থ্য অনুযায়ী বইটি কিনে পাশে দাঁড়ান।</p>
+  <p>আপনার ভালোবাসা ও সহযোগিতাই আমাদের এগিয়ে যাওয়ার শক্তি। আপনার জন্য ভালোবাসা ও কৃতজ্ঞতা। ❤️</p>
+  <p><b>— Romo Romio</b><br>Romo Romio Guitar Academy</p>
+
+  <h2 id="payment">Payment Details</h2>
+  <div class="notice"><b>How to get your e-book:</b><br>
+  1. Pay ৳100 using one of the methods below.<br>
+  2. Save the payment transaction ID (TrxID).<br>
+  3. Send the TrxID and your email/contact details to the page owner for manual verification.<br>
+  4. After the payment is verified, the book PDF will be sent to you.</div>
+
+  <h2>📱 bKash &amp; Rocket</h2>
+  <div class="card">
+    <div class="row"><span class="key">bKash — Personal</span><b id="bkash">+8801716519460</b><button class="copy" onclick="copyValue('bkash')">Copy</button><br><span class="small">Reference: Shahana Parvin</span></div>
+    <div class="row"><span class="key">Rocket — Personal</span><b id="rocket">+88013560425277</b><button class="copy" onclick="copyValue('rocket')">Copy</button><br><span class="small">Reference: MD REZWANUL KARIM RAZIB</span></div>
+  </div>
+
+  <h2>🏦 Bank Transfer</h2>
+  <div class="card">
+    <div class="row"><span class="key">Account Name</span>MD REZWANUL KARIM (RAZIB)</div>
+    <div class="row"><span class="key">Account Number</span><b id="account">7017411023040</b><button class="copy" onclick="copyValue('account')">Copy</button></div>
+    <div class="row"><span class="key">Bank</span>Dutch-Bangla Bank</div>
+    <div class="row"><span class="key">Branch</span>AB SHYAMOLI BRANCH</div>
+    <div class="row"><span class="key">Routing Number</span>090263978</div>
+    <div class="row"><span class="key">SWIFT Code</span>DBBLBDDH</div>
+    <div class="row"><span class="key">Bank Address</span>Shyamoli Cinema Complex, Plot # 23/8B &amp; 23/8C, Holding No. 24/1 &amp; 24/2, Mohammadpur, Dhaka 1207</div>
+    <div class="row"><span class="key">Purpose</span>Book purchase / support</div>
+  </div>
+
+  <div class="book">
+    <h2 style="border:0;margin:0">GET A BOOK • SUPPORT A DREAM</h2>
+    <p>Thank you for supporting Romo Romio and our educational initiatives. ❤️</p>
+  </div>
+  <p class="small">Please verify account details with the account holder before sending payment. This page does not process payments or automatically verify transactions.</p>
+</main>
+<footer>© 2026 Romo Romio • Romo Romio Guitar Academy</footer>
+</div>
+<script>
+function copyValue(id){
+ const value=document.getElementById(id).textContent.trim();
+ if(navigator.clipboard && window.isSecureContext){
+   navigator.clipboard.writeText(value).then(()=>alert('Copied: '+value)).catch(()=>fallback(value));
+ }else{fallback(value)}
+}
+function fallback(value){
+ const el=document.createElement('textarea');el.value=value;document.body.appendChild(el);el.select();
+ try{document.execCommand('copy');alert('Copied: '+value)}catch(e){alert('Please copy manually: '+value)}
+ el.remove();
+}
+</script>
+</body>
+</html>
